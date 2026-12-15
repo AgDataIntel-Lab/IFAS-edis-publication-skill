@@ -42,9 +42,9 @@ If your organization manages skills centrally, ask your admin to add it.
 Copy the skill folder into your skills directory:
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/AgDataIntel-Lab/IFAS-edis-publication-skill.git
 mkdir -p ~/.claude/skills
-cp -r <repo-folder>/edis-publication-development ~/.claude/skills/
+cp -r IFAS-edis-publication-skill/edis-publication-development ~/.claude/skills/
 ```
 
 For one project only, use `<project>/.claude/skills/` instead.
