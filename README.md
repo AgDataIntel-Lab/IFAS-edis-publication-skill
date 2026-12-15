@@ -1,6 +1,6 @@
 # EDIS Publication Development Skill
 
-A Claude skill for planning, drafting, reviewing, and formatting UF/IFAS Extension (EDIS) publications, such as fact sheets, bulletins, circulars, and management guides. It works through a four-stage workflow, keeps track of evidence and open questions, and builds the final Word manuscript from the EDIS template. That manuscript includes the author information and the AI disclosure items required by the EDIS AI Guidelines.
+A Generative AI skill for planning, drafting, reviewing, and formatting UF/IFAS Extension (EDIS) publications, such as fact sheets, bulletins, circulars, and management guides. It works through a four-stage workflow, keeps track of evidence and open questions, and builds the final Word manuscript from the EDIS template. That manuscript includes the author information and the AI disclosure items required by the EDIS AI Guidelines.
 
 ## What the skill does
 
