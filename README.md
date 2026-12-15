@@ -49,6 +49,28 @@ cp -r IFAS-edis-publication-skill/edis-publication-development ~/.claude/skills/
 
 For one project only, use `<project>/.claude/skills/` instead.
 
+### OpenAI Codex (CLI, IDE extension, or app)
+
+Codex uses the same skill format (a folder with a `SKILL.md` file), so the skill works without changes. Install the folder, not the `.skill` file, which is for Claude only:
+
+```bash
+git clone https://github.com/AgDataIntel-Lab/IFAS-edis-publication-skill.git
+mkdir -p ~/.agents/skills
+cp -r IFAS-edis-publication-skill/edis-publication-development ~/.agents/skills/
+```
+
+- For a single project, copy the folder into `<project>/.agents/skills/` instead.
+- If Codex does not list the skill, try `~/.codex/skills/` (an older location in some Codex docs).
+- Restart Codex after installing.
+- To use the skill, run `/skills` or type `$edis-publication-development` in your prompt. Codex can also choose it on its own when a request matches the skill's description.
+
+Notes for Codex:
+
+- Word (.docx) files are built on your own computer, so Python or Node needs a Word library such as `python-docx` or `docx`.
+- If Codex cannot read `EDIS_AI_Guidelines.pdf`, the key rules are already in `references/formatting-rules.md`.
+
+See the [Codex Agent Skills documentation](https://developers.openai.com/codex/skills) for current install locations.
+
 ### Rebuild the `.skill` file after editing
 
 ```bash
