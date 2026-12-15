@@ -81,8 +81,6 @@ zip -r edis-publication-development.skill edis-publication-development
 
 Start a chat and describe the publication. You can name the skill directly (for example, `/edis-publication-development`) or simply ask for an EDIS publication. Examples:
 
-- "Plan an EDIS fact sheet for county agents on interpreting soil moisture sensor readings. Source files attached."
-- "Outline approved. Draft the fact sheet."
 - "Review this draft as an EDIS reviewer."
 - "Convert the draft into the EDIS template and prepare it for submission."
 
