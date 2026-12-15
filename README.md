@@ -1,15 +1,15 @@
 # EDIS Publication Development Skill
 
-A Generative AI skill for planning, drafting, reviewing, and formatting UF/IFAS Extension (EDIS) publications, such as fact sheets, bulletins, circulars, and management guides. It works through a four-stage workflow, keeps track of evidence and open questions, and builds the final Word manuscript from the EDIS template. That manuscript includes the author information and the AI disclosure items required by the EDIS AI Guidelines.
+A Generative AI skill that turns an existing manuscript into a UF/IFAS Extension (EDIS) publication ready to submit. It works on fact sheets, bulletins, circulars, and management guides. It can also review your draft against EDIS requirements before you submit it. It tracks evidence and open questions, and it builds the final Word manuscript from the EDIS template, including the author information and the AI disclosure items required by the EDIS AI Guidelines.
 
 ## What the skill does
 
-| Stage | What you ask for | What you get |
+Start with your own draft. The skill helps in two ways:
+
+| Task | What you ask for | What you get |
 |---|---|---|
-| 1. Plan | "Plan an EDIS fact sheet on …" | Purpose, audience, publication type, title options, outline, figure and table plan, evidence inventory, and a list of gaps. It pauses for your approval. |
-| 2. Draft | "The outline is approved. Draft it." | A full draft with author information, citations, figure and table captions with credits and alt text, and an unresolved-items list. |
-| 3. Review | "Review this draft as a skeptical EDIS reviewer." | A ranked review report and a revised manuscript. |
-| 4. Finalize | "Prepare this for EDIS submission." (attach the official EDIS Word template) | A Word file built from your template, with open items as Word comments, plus a submission checklist. |
+| Review against EDIS requirements (optional) | "Review this draft as an EDIS reviewer." | A ranked review report covering Extension relevance, audience, organization, evidence, figures and tables, citations, author information, and AI disclosure, plus a revised manuscript. |
+| Prepare for publication | "Convert the draft into the EDIS template and prepare it for submission." (attach the official EDIS Word template) | A Word file built from your template, with open items as Word comments, plus a submission checklist. |
 
 The skill never invents references, data, author details, or approvals. Anything it cannot confirm is marked `[NEEDS EVIDENCE]`, `[NEEDS VERIFICATION]`, `[AUTHOR INPUT NEEDED]`, or `[EDITORIAL DECISION NEEDED]`.
 
@@ -79,7 +79,7 @@ zip -r edis-publication-development.skill edis-publication-development
 
 ## How to use it
 
-Start a chat and describe the publication. You can name the skill directly (for example, `/edis-publication-development`) or simply ask for an EDIS publication. Examples:
+Start a chat, attach your draft, and say what you need. You can name the skill directly (for example, `/edis-publication-development`). Examples:
 
 - "Review this draft as an EDIS reviewer."
 - "Convert the draft into the EDIS template and prepare it for submission."
@@ -88,7 +88,7 @@ Start a chat and describe the publication. You can name the skill directly (for 
 
 - **Authors:** for each author, give the full name, position or title, department or county office, and UF/IFAS unit and location. The skill uses these for the author list and the author affiliation (bio) statement, and asks for anything missing.
 - **Audience:** who the publication is for.
-- **Sources:** research papers, data, earlier EDIS publications, and your own field notes. Say which findings are unpublished.
+- **Your draft**, plus any sources it relies on (research papers, data, earlier EDIS publications, field notes). Say which findings are unpublished.
 - **Citation style:** Chicago (the EDIS default) unless you ask for another style, such as APA 7.
 - **AI use:** which AI tools helped with writing or images, so the disclosure statement and image credits can be written correctly.
 - **The EDIS Word template:** attach the current official template when you want a Word file. The template is not included in this repository; get it from UF/IFAS Communications. Without it, the skill builds a clean .docx with matching style names, which you then move into the template.
