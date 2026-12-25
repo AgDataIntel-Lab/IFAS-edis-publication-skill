@@ -19,6 +19,10 @@ The skill never invents references, data, author details, or approvals. Anything
 edis-publication-development/
 ├── SKILL.md                                # skill instructions (workflow and rules)
 └── references/
+    ├── edis-official-sources.md            # IFAS Digital Publishing SharePoint (UF login): key files,
+    │                                       #   versions, current requirements, reviewer/approver checklists
+    ├── accessibility-text.md               # UF prompt for alt text, image descriptions, text
+    │                                       #   transcription, and table summaries
     ├── formatting-rules.md                 # short checklist: manuscript order, author bios,
     │                                       #   citations, AI disclosure, building the .docx
     ├── edis-template-guide.md              # distilled EDIS Word template + instructions:
@@ -93,11 +97,29 @@ Start a chat, attach your draft, and say what you need. You can name the skill d
 - **AI use:** which AI tools helped with writing or images, so the disclosure statement and image credits can be written correctly.
 - **The EDIS Word template:** attach the current official template when you want a Word file. The template is not included in this repository; get it from UF/IFAS Communications. Without it, the skill builds a clean .docx with matching style names, which you then move into the template.
 
+## Official source (UF login required)
+
+Current EDIS requirements are on the [IFAS Digital Publishing SharePoint site](https://uflorida.sharepoint.com/sites/ifas-digital-publishing), which needs a UF (GatorLink) Microsoft 365 login. The skill reads it through a connected Microsoft 365 account, or a browser signed in with your UF account. Without access, it uses the bundled summaries and marks items to confirm.
+
+## Human checkpoints
+
+The skill stops and asks the author (with a question card where the app has one) at eight points. It does not continue past a checkpoint until the author answers; Word comments and flags do not count as a checkpoint.
+
+1. scope and suitability;
+2. authors and contributors;
+3. evidence and unpublished data;
+4. recommendations and safety;
+5. images, permissions, and credits;
+6. accessibility text;
+7. AI use and data handling;
+8. final pre-submission check.
+
 ## Formatting rules built in
 
 - The manuscript order follows the template: Abstract (above the title), Title, author list, Introduction, Heading 2 sections, Summary, References.
 - The skill uses the template's named styles throughout, including `Abstract`, `Title`, `AuthorList`, `Table-caption`, `Table-Header`, `Table-Data`, `Display-Table`, `Text Box`, and `Reference`.
-- Each figure goes in a four-row, one-column table (image, label, caption, credit) at 300 dpi or higher, with alt text.
+- Each figure goes in a four-row, one-column table (image, label, caption, credit) at 300 dpi or higher and at least 1600 pixels wide.
+- Every image gets alt text, an image description, and a transcription of any text in it (UF accessibility prompt). Every table gets a summary.
 - **Author information:** a complete affiliation statement for every author, never guessed.
 - **AI disclosure** (EDIS AI Guidelines v2.1):
   - The "Declaration of Generative AI and AI-Assisted Technologies in the Writing Process" is added when AI helped write the text.

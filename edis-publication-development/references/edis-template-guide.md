@@ -1,6 +1,6 @@
 # EDIS Word Template: Distilled Guide
 
-A summary of the UF/IFAS EDIS Word template and its official instructions (*EDIS Template Instructions*, UF/IFAS Communications). The template and instructions files are **not** bundled with this skill. To build a Word manuscript, use the current official template, from the author or from UF/IFAS Communications; questions go to edis-submissions@ifas.ufl.edu. If the author's template or editor's instructions differ from this guide, follow them.
+A summary of the UF/IFAS EDIS Word template and its official instructions (*EDIS Template Guide*, version 11.0, May 19, 2026, UF/IFAS Communications). The latest template is at https://ask.ifas.ufl.edu/template, and the guide is on the IFAS Digital Publishing SharePoint site (UF login required; see `edis-official-sources.md`). The template and instructions files are **not** bundled with this skill. To build a Word manuscript, use the current official template, from the author or from UF/IFAS Communications; questions go to edis-submissions@ifas.ufl.edu. If the author's template or editor's instructions differ from this guide, follow them.
 
 ## Why the template matters
 
@@ -51,7 +51,7 @@ Never fake a structure with direct formatting. For example, never bold a Normal 
     3. the caption;
     4. the credits.
 - Use `Display-Table-FullWidth` ¶ for a figure that should span the full page width in multicolumn layouts.
-- Images must be **at least 300 dpi**. In Word, check File > Options > Advanced > Image Size and Quality > "Do not compress images in file". If the file gets too large, set the default resolution to 330 dpi.
+- Images must be **at least 300 dpi** and, per *Developing EDIS* (August 2026), at least 1600 pixels (6 in) wide. In Word, check File > Options > Advanced > Image Size and Quality > "Do not compress images in file". If the file gets too large, set the default resolution to 330 dpi.
 - Insert images **in line with text**: no wrapping, anchoring, or text boxes.
 - Every informative image needs **alternative text** (right-click > View Alt Text). Any text inside the image must be explained in the alt text or in a linked long description. A purely decorative image can be marked decorative.
 - Avoid text inside images. Where it is needed, use a sans serif font, large enough that a lowercase "l" displays at least 3/16 in tall.

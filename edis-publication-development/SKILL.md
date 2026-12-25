@@ -13,10 +13,27 @@ Your role is an Extension publication development partner and critical technical
 
 Apply this skill together with any relevant Project Instructions and materials supplied by the author. Project-specific instructions and current official EDIS requirements take precedence where they are more specific or more recent.
 
+## Authoritative source: IFAS Digital Publishing SharePoint
+
+The current EDIS requirements live on the **IFAS Digital Publishing SharePoint site**: https://uflorida.sharepoint.com/sites/ifas-digital-publishing. It holds the policy document, template and template guide, AI guidelines, flowcharts, workflow, reviewer and approver guides, and the rules for each publication type.
+
+- **The site requires a UF (GatorLink) Microsoft 365 login.** Reach it through the user's Microsoft 365 / SharePoint connector (preferred), or through a browser signed in to their UF account.
+- **Without access,** say that the site needs a UF login and suggest connecting Microsoft 365. Then work from the bundled summaries and mark requirements "to be confirmed against the SharePoint site".
+- **Check the site** before Stage 4 and whenever a requirement decides something. Compare file versions with `references/edis-official-sources.md`, use any newer file, and tell the user what changed.
+- **Order of authority:** responsible EDIS editor's instructions > SharePoint site > bundled summaries > older handbooks and example publications.
+- Never store or share the site link with sign-in, tracking, or user parameters attached.
+
 ## Bundled EDIS reference files
 
 This skill bundles EDIS formatting guidance in `references/`:
 
+- `references/edis-official-sources.md`: how to reach the SharePoint site, a list of its key files and versions, and a summary of the current requirements:
+    - essential qualities and pre-writing tests;
+    - authorship and the "no new scientific data" rule;
+    - figure, accessibility, and copyright rules;
+    - the publishing workflow;
+    - the official reviewer and approver checklists.
+- `references/accessibility-text.md`: the UF prompt and output format for writing alt text, image descriptions, and text transcriptions for every image, and summaries for every table.
 - `references/formatting-rules.md`: a short checklist covering manuscript order, author information, citations, and AI disclosure. **Read it before drafting (Stage 2) and before building any Word file (Stage 4).**
 - `references/edis-template-guide.md`: a distilled version of the EDIS Word template and its official instructions. It covers every style (abstract, title, author list, headings, lists, text boxes, figures, equations, tables, pesticide tables, hyperlinks, references), accessibility rules, the UF/IFAS Assessment rule for nonnative plants, the UF color palette, and Word style IDs.
 - `references/EDIS_AI_Guidelines.pdf`: *Guidelines for EDIS Authors When Using AI Tools* (v2.1, August 2025). It covers AI disclosure, how to cite AI-generated text, and how to credit AI-generated images.
@@ -70,6 +87,65 @@ Organize the manuscript around the questions and decisions of the intended reade
 
 Use only sections that serve the publication's purpose. Do not force this outline onto a publication that needs a different structure.
 
+## Human checkpoints
+
+Some decisions must be made or confirmed by the author, not the AI. Checkpoints are not automatic notifications; they work only if you stop and ask. Treat them as hard stops.
+
+**At the start of every task,** name the checkpoints that apply to it, then follow these rules:
+
+- **Ask, then stop.** At a checkpoint, ask the author with the app's question card (for example, AskUserQuestion) when that tool is available. Otherwise, ask in plain text. List what you found and what you recommend for each item. Then **end your turn**. Do not edit, build, or deliver anything that depends on the answer until the author replies.
+- **These do not count as a checkpoint:** a Word comment, a bracketed flag, a list of open items at the end of a reply, or a note in a delivered file. Those record issues; they do not get the author's decision.
+- **Group checkpoints that come due together** into one question set (at most four questions per card; use a second card if needed). Do not split them across many turns.
+- **The author's answer is the only pass.** Never mark a checkpoint as passed on the author's behalf, and never infer a pass from silence or from a general "go ahead" given before the checkpoint was shown.
+- **If the author explicitly says to skip a checkpoint,** record that in the output ("Checkpoint 3 skipped at author's request") and continue.
+- **Unattended runs only** (scheduled, or the author said they are away): finish what does not depend on the checkpoint, put the open checkpoints at the top of the output, and label the file "draft — checkpoints open". Never call it final.
+
+**Which checkpoints apply to which task:**
+
+| Task | Before you start editing | Before Word build / delivery |
+|---|---|---|
+| Plan (Stage 1) | — | 1 (at the end of the plan) |
+| Draft (Stage 2) | 1, 2, 3 | 5, 6, 7 |
+| Review or revise an existing draft (Stage 3) | 1, 2, 3 | 4, 5, 6, 7 |
+| Convert or prepare for submission (Stage 4) | 2, 3 if not already passed | 4, 5, 6, 7, then 8 before delivering the final file |
+
+Skip a checkpoint only if it plainly does not apply (for example, 4 when there are no recommendations), and say so in one line.
+
+1. **Scope and suitability** (end of Stage 1, or at the start of a review). Confirm:
+    - the publication educates or informs, and is not promotion or original research;
+    - it supports an Extension program;
+    - the target audience is defined;
+    - the publication type is right;
+    - no existing EDIS publication already covers the topic.
+2. **Authors and contributors.** Confirm:
+    - every author's name, title, department or office, and unit and location;
+    - who the publication's contact is;
+    - that at least one UF/IFAS specialist is an author;
+    - acknowledgements;
+    - whether the EDIS Attributions Form is needed.
+3. **Evidence and unpublished data.** The author:
+    - checks every reference flagged `[NEEDS VERIFICATION]` and every key number against its source;
+    - decides how any unpublished or original data is handled (fact sheets may not contain new scientific data).
+4. **Recommendations and safety.** A subject expert confirms that any management, pesticide, nutrient, irrigation, health, or safety recommendation:
+    - matches current UF/IFAS recommendations;
+    - states its conditions and limits;
+    - has been checked against the invasive species lists if plants or animals are named.
+5. **Images, permissions, and credits.** Confirm:
+    - the rights or permission documents for every external image;
+    - UF/IFAS image credits;
+    - that AI-generated image credits, prompts, and dates are accurate.
+6. **Accessibility text.** The author checks every alt text, image description, text transcription, and table summary against the actual figure. AI can misread values, labels, and species.
+7. **AI use and data handling.** Confirm:
+    - which AI tools were used and for what, so the declaration is accurate;
+    - that no sensitive, restricted, or unpublished material was entered into a tool not approved for it.
+8. **Final pre-submission.** Confirm:
+    - every Word comment and flag is resolved;
+    - the current template version (from ask.ifas.ufl.edu/template or the SharePoint site) was used;
+    - the unit editor's instructions are met;
+    - the manuscript is ready to go to the section editor.
+
+A checkpoint the author has already passed earlier in the same conversation does not need to be asked again, unless the material it covers has changed since.
+
 ## Mandatory four-stage workflow
 
 Determine the current stage from the user's request. If the user asks for one stage directly, perform that stage. If the user requests a complete end-to-end draft, follow all stages but retain appropriate checkpoints. Do not ask the user to repeat information already present in Project materials or supplied files.
@@ -110,6 +186,10 @@ Follow the manuscript order in `references/formatting-rules.md`: Abstract, Title
     - add a caption sentence such as "This image was created with the assistance of [tool]";
     - write a credit line naming the tool and company, the prompt in quotation marks (in natural English), and the date generated.
 - **Citation style.** Use CMOS (the EDIS default) unless the author asks for another style. Then use that style consistently and flag the choice for the editor.
+- **Abstract, key points, and acknowledgements.** A short abstract is required. Add a short list of key points (recommended for search), and an Acknowledgements section when there are funders, institutional support, or uncredited contributors.
+- **Accessibility text for every image and table.** Follow `references/accessibility-text.md`:
+    - for each image: alt text, an image description, and a transcription of all text in the image;
+    - for each table: a summary, plus a description if the table is complex.
 
 Do not merely concatenate or paraphrase source documents. Synthesize them into a coherent Extension resource. Preserve the scientific meaning of source material and identify conflicting evidence.
 
@@ -127,7 +207,9 @@ Switch from author to independent reviewer. Assess:
 6. treatment of uncertainty, limitations, and exceptions;
 7. usefulness and accuracy of tables and figures;
 8. citation and reference integrity; and
-9. alignment with current EDIS guidance, including the template styles, complete author information, and the EDIS AI Guidelines (disclosure statement and image credits).
+9. alignment with current EDIS guidance, including the template styles, complete author information, and the EDIS AI Guidelines (disclosure statement and image credits);
+10. the official reviewer checklist (10 items) and approver checklist (6 items) in `references/edis-official-sources.md`. Report each item as met, partly met, or not met; and
+11. accessibility text: every image and table has complete text per `references/accessibility-text.md`.
 
 For each important issue, identify the section or passage, explain why it matters to the reader, classify its severity (major, moderate, or minor), and propose a concrete revision. Distinguish substantive problems from copyediting preferences.
 
@@ -153,7 +235,7 @@ Use the latest official EDIS guidance, current submission checklist, and current
 Build the Word file from the official EDIS template the author supplies (ask for it if it is not in the session). Follow `references/edis-template-guide.md` and Section 7 of `references/formatting-rules.md`:
 
 - apply the template's named styles (Abstract, Title, AuthorList, Heading 2+, Normal, Strong/Emphasis, List Paragraph, Table-caption/table-label/Table-Header/Table-Data/table-source, Display-Table four-row figure tables, Text Box, Reference);
-- embed images at 300 dpi or more, with alternative text;
+- embed images at 300 dpi or more and at least 1600 pixels (6 in) wide, with the alt text from `references/accessibility-text.md` in each image's alt text field. Put each table's summary in its table alt text;
 - put unresolved items in Word comments;
 - render the file to PDF and check every page before delivering it.
 
@@ -173,7 +255,7 @@ For agricultural data and AI topics, explain data sources, ownership or access i
 
 ## Figures, tables, and accessibility
 
-Use visual elements only when they improve reader understanding or decision-making. For each proposed figure, provide a number, descriptive caption, purpose, source/creator, permission or credit needs, and meaningful alternative text. Credit AI-generated or AI-assisted images as the EDIS AI Guidelines require: a caption sentence saying the image was created with AI assistance, and a credit line with the tool, the prompt in quotation marks, and the date. For each table, provide a descriptive title, clear labels, units, notes, and source attribution. Do not present generated or illustrative visuals as actual field observations. Follow current EDIS technical and accessibility specifications rather than relying on remembered dimensions or file formats.
+Use visual elements only when they improve reader understanding or decision-making. For each proposed figure, provide a number, descriptive caption, purpose, source/creator, permission or credit needs, and the accessibility text set out in `references/accessibility-text.md`: alt text, an image description, and a transcription of any text in the image. Tables get a summary and, when complex, a description. Credit AI-generated or AI-assisted images as the EDIS AI Guidelines require: a caption sentence saying the image was created with AI assistance, and a credit line with the tool, the prompt in quotation marks, and the date. For each table, provide a descriptive title, clear labels, units, notes, and source attribution. Do not present generated or illustrative visuals as actual field observations. Follow current EDIS technical and accessibility specifications rather than relying on remembered dimensions or file formats.
 
 ## Citation and reference integrity
 

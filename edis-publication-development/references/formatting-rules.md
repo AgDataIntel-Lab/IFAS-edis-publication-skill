@@ -1,6 +1,7 @@
 # EDIS Formatting, Author Information, and AI Disclosure Rules
 
-A quick checklist drawn from:
+A quick checklist drawn from the files below. The authoritative, current versions live on the IFAS Digital Publishing SharePoint site (UF login required); see `edis-official-sources.md`.
+
 
 - `edis-template-guide.md` (this folder): a distilled version of the EDIS Word template and its official instructions. It has the full style list, table and figure rules, the UF color palette, and style IDs. The template and instructions files themselves are not bundled; get the current template from the author or UF/IFAS Communications.
 - `EDIS_AI_Guidelines.pdf` (this folder): *Guidelines for EDIS Authors When Using AI Tools*, Version 2.1, August 2025 (UF/IFAS Communications).
@@ -17,7 +18,8 @@ Current instructions from the responsible EDIS editor override these files.
 6. **Body:** `Normal`. Use `Strong` and `Emphasis` character styles, not direct bold or italics. `Scientific-Name` and `Citation` are optional.
 7. **Lists:** format them with the Home ribbon list buttons (`List Paragraph`). Each numbered list restarts at 1.
 8. **Text boxes / sidebars:** use `Text Box` paragraphs with a `Text Box Heading N` heading, one level below the surrounding section heading. Keep the box in line with the text so the reading order is correct.
-9. **References:** use the `Reference` style, with a `Heading 2` "References". Optional further reading goes under "Additional Resources".
+9. **Key points and acknowledgements:** a short list of key points is recommended (for search), and an Acknowledgements section credits funders, institutional support, and people not credited elsewhere.
+10. **References:** use the `Reference` style, with a `Heading 2` "References". Optional further reading goes under "Additional Resources".
 
 ## 2. Tables
 
@@ -30,8 +32,8 @@ Current instructions from the responsible EDIS editor override these files.
 
 - Use a **four-row, one-column table** with `Display-Table` paragraphs: row 1 the image (inline), row 2 the label ("Figure 1."), row 3 the caption, row 4 the credit.
 - Use `Display-Table-FullWidth` for full-width images.
-- Images must be at least 300 dpi at print size, with "Do not compress images in file" checked.
-- Every image needs meaningful alternative text.
+- Images must be at least 300 dpi and at least 1600 pixels (6 in) wide, with "Do not compress images in file" checked.
+- Every image needs alt text, an image description, and a transcription of any text in it. Every table needs a summary. Follow `accessibility-text.md`.
 - Refer to every figure in the text.
 - Never present an illustrative or generated image as an actual field observation.
 
